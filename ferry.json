@@ -1,0 +1,19 @@
+{
+  "ports": "spatie/laravel-multitenancy",
+  "parity": "partial",
+  "missing": [
+    "PrefixCacheTask",
+    "SwitchRouteCacheTask and shared_routes_cache",
+    "Custom tenant model (tenant_model, IsTenant)",
+    "Overridable actions (actions setting)",
+    "TenantCollection (eachCurrent, mapCurrent)",
+    "Tenant-aware jobs by default (queues_are_tenant_aware_by_default)",
+    "queueable_to_job and the tenant_aware_jobs / not_tenant_aware_jobs lists",
+    "Tenant-aware queued closures, listeners, mailables, notifications and broadcasts",
+    "Retrying tenant-aware jobs (queue:retry)",
+    "TenantAware concern for your own commands (--tenant on any command)",
+    "MigrateTenantAction",
+    "UsesTenantConnection and UsesMultitenancyConfig",
+    "Octane integration"
+  ]
+}
